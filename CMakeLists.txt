@@ -43,6 +43,7 @@ add_executable(agv_${PROJECT_NAME}_node
 	src/agv_robot_info_class.cpp
 	src/agv_robot_info_node.cpp
 	src/robot_info_class.cpp
+	src/hydraulic_system_monitor.cpp
 )
 
 

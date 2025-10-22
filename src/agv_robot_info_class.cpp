@@ -20,7 +20,10 @@ void AGVRobotInfo::publish_data()
     data.data_field_03 = "IP Address: " + ip_address;
     data.data_field_04 = "Firmware Version: " + firmware_version;
     data.data_field_05 = "Max Payload: " + maximum_payload;
-   
+    data.data_field_06 = "Hydraulic Oil Temperature: " + monitor.check_hydraulics("hydraulic_oil_temperature");
+    data.data_field_07 = "Hydraulic Oil Tank Fill Level: " + monitor.check_hydraulics("hydraulic_oil_tank_fill_level");
+    data.data_field_08 = "Hydraulic Oil Pressure: " + monitor.check_hydraulics("hydraulic_oil_pressure");
+
     info_pub.publish(data);
     ROS_INFO("AGV Data Published");
 }
